@@ -1,0 +1,119 @@
+/* src/App.css */
+.App {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* TareaForm styles */
+.tarea-form-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tarea-form-container input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.tarea-form-container button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tarea-form-container button:hover {
+    background-color: #0056b3;
+}
+
+.error-message {
+    color: red;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* ListaTareas styles */
+.tarea-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tarea-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: #fff;
+    border-radius: 6px;
+    border-left: 5px solid #007bff;
+    transition: border-left 0.3s;
+}
+
+.tarea-item.completada {
+    border-left: 5px solid #28a745;
+    opacity: 0.7;
+}
+
+.tarea-item-text {
+    flex-grow: 1;
+    padding-left: 10px;
+    cursor: pointer;
+}
+
+.tarea-item.completada .tarea-item-text {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.tarea-actions button {
+    margin-left: 8px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Sorting and Filtering styles */
+.controls-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #eee;
+    border-radius: 6px;
+}
+
+.sort-button {
+    padding: 8px 12px;
+    margin-left: 10px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
